@@ -1,15 +1,27 @@
-/*
- This software is distributed WITHOUT ANY WARRANTY and without even the
- implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-
- This program is open-source LGPL 3 (see copying.txt).
- Authors:
- Gregoire Vincent    gregoire.vincent@ird.fr
- Julien Heurtebize   julienhtbe@gmail.com
- Jean Dauzat         jean.dauzat@cirad.fr
- Rémi Cresson        cresson.r@gmail.com
-
- For further information, please contact Gregoire Vincent.
+/**
+ * AMAPVox LiDAR voxelization software for ecological and forestry applications.
+ * 
+ * Website: https://amapvox.org
+ * Contact: contact@amapvox.org
+ *
+ * Copyright (C) IRD (Institut de Recherche pour le Développement), 2015-present,
+ * licensed under the EUPL-1.2-or-later.
+ *
+ * Contributors (alphabetical):
+ *   Cécile ANTIN, Yuchen BAI, Nicolas BARBIER, Rémi CRESSON, Jean DAUZAT,
+ *   Jean-Baptiste DURAND, Julien HEURTEBIZE, Pol KENNEL, Claudia LAVALLEY,
+ *   Olivier MARTIN, François PIMONT, Philippe VERLEY (lead developer),
+ *   Grégoire VINCENT (lead scientist)
+ *
+  * Description:
+ *   AMAPVox is an open-source platform to extract ecologically meaningful
+ *   information from LiDAR point clouds, particularly in tropical forests.
+ *   Features include voxel grid generation, vegetation filtering, LiDAR beam
+ *   propagation simulation, and estimation of ecological variables (e.g., PAD,
+ *   LAI). Supports terrestrial, aerial, and UAV-based LiDAR data.
+ * 
+ * License: 
+ *   https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12 
  */
 package org.amapvox.commons.raster.multiband;
 

@@ -64,17 +64,17 @@ AMAPVox::run()
 
 For questions, feedback and bug reporting `contact <at> amapvox.org`
 
-Bug report page <https://forge.ird.fr/amap/amapvox/-/issues> or alternatively <https://github.com/umr-amap/AMAPVox/issues>
+Bug report page <https://forge.ird.fr/amap/amapvox/amapvox/-/issues> or alternatively <https://github.com/umr-amap/AMAPVox/issues>
 
 Senior scientist: Grégoire Vincent (IRD) `gregoire.vincent <at> ird.fr`
 
-Main developper: Philippe Verley (IRD) `philippe.verley <at> ird.fr`
+Lead developper: Philippe Verley (IRD) `philippe.verley <at> ird.fr`
 
 ## Releases, changes history and source code
 
 Releases and changes history: <https://forge.ird.fr/amap/amapvox/-/releases>
 
-Source code: `git clone https://forge.ird.fr/amap/amapvox.git`
+Source code: `git clone https://forge.ird.fr/amap/amapvox/amapvox.git`
 
 ## Requirement
 
@@ -84,7 +84,7 @@ For `AMAPVox < 2.0.0` Java 1.8 is mandatory (Oracle or Corretto) and must be ins
 
 RiVLib library (RIEGL proprietary library for reading RSP/RXP scans) has only been compiled for Win64 and Linux_x86_64.
 
-## License
+## Copyright & license
 
-AMAPVox is governed by the **CeCILL-B license** under French law and abiding by the rules of distribution of free software. You can  use, modify and/ or redistribute the software under the terms of the CeCILL-B license as circulated by CEA, CNRS and INRIA at the following URL <http://www.cecill.info>.
+Copyright (C) IRD (Institut de Recherche pour le Développement), 2015-present, licensed under the [EUPL-1.2-or-later](./LICENSE).
 

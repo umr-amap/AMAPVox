@@ -3,6 +3,7 @@
 ## AMAPVox 2.5
 
 - 2.5.0 (yyy-MM-dd) (_Released/Not release on CRAN_)
+  - License update to EUPL-1.2
   - Feature:
   - Bugfix: 
 

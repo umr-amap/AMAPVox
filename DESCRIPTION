@@ -13,7 +13,7 @@ Description: Read, manipulate and write voxel spaces. Voxel spaces are
     leaf area through several theoretical/numerical approaches. See more
     in the article Vincent et al. (2017) <doi:10.23708/1AJNMP> and the
     technical note Vincent et al. (2021) <doi:10.23708/1AJNMP>.
-License: CeCILL (>=2)
+License: EUPL (>=1.2)
 URL: https://amapvox.org
 BugReports: https://forge.ird.fr/amap/amapvox/AMAPVox/-/issues
 Depends:

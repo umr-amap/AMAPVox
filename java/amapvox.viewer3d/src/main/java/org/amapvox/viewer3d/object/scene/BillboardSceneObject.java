@@ -1,20 +1,27 @@
-/*
- * Copyright (C) 2016 UMR AMAP (botAnique et Modélisation de l'Architecture des Plantes et des végétations.
+/**
+ * AMAPVox LiDAR voxelization software for ecological and forestry applications.
+ * 
+ * Website: https://amapvox.org
+ * Contact: contact@amapvox.org
  *
- * This library is free software; you can redistribute it and/or
- * modify it under the terms of the GNU Lesser General Public
- * License as published by the Free Software Foundation; either
- * version 2.1 of the License, or (at your option) any later version.
+ * Copyright (C) IRD (Institut de Recherche pour le Développement), 2015-present,
+ * licensed under the EUPL-1.2-or-later.
  *
- * This library is distributed in the hope that it will be useful,
- * but WITHOUT ANY WARRANTY; without even the implied warranty of
- * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
- * Lesser General Public License for more details.
+ * Contributors (alphabetical):
+ *   Cécile ANTIN, Yuchen BAI, Nicolas BARBIER, Rémi CRESSON, Jean DAUZAT,
+ *   Jean-Baptiste DURAND, Julien HEURTEBIZE, Pol KENNEL, Claudia LAVALLEY,
+ *   Olivier MARTIN, François PIMONT, Philippe VERLEY (lead developer),
+ *   Grégoire VINCENT (lead scientist)
  *
- * You should have received a copy of the GNU Lesser General Public
- * License along with this library; if not, write to the Free Software
- * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston,
- * MA 02110-1301  USA
+  * Description:
+ *   AMAPVox is an open-source platform to extract ecologically meaningful
+ *   information from LiDAR point clouds, particularly in tropical forests.
+ *   Features include voxel grid generation, vegetation filtering, LiDAR beam
+ *   propagation simulation, and estimation of ecological variables (e.g., PAD,
+ *   LAI). Supports terrestrial, aerial, and UAV-based LiDAR data.
+ * 
+ * License: 
+ *   https://interoperable-europe.ec.europa.eu/collection/eupl/eupl-text-eupl-12 
  */
 package org.amapvox.viewer3d.object.scene;
 
